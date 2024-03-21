@@ -5,7 +5,9 @@
 
 ## Build the Project into a .PKG
 
-To build new versions yourself, you can simply run the `./build.sh` script and specify a version number for the `.pkg`. The resulting `.pkg` will include the LaunchDaemons and target script as well as necessary preinstall/postinstall scripts. If you do not include a version number as a parameter then the current tag will be assigned as the default.
+The provided package in the Releases page functions with reasonable defaults and can be deployed directly. Jamf Pro users can alter the defaults using a postinstall script, see below.
+
+To build the package yourself including your own defaults, you can simply run the `./build.sh` script and specify a version number for the `.pkg`. The resulting `.pkg` will include the LaunchDaemons and target script as well as necessary preinstall/postinstall scripts. If you do not include a version number as a parameter then the current tag will be assigned as the default.
 
 You can customise the settings of the script within `build.sh`. For instance, you can change the default time between script runs, and you can change the identifier of the preferences files.
 
